@@ -1,6 +1,6 @@
 ## want  12 US dollars smart voice robot  
 
-![]()
+![](https://github.com/deepopen-com/daacoo/blob/main/assets/chatrobot.jpg)
 
 email   19910761882@163.com
 
