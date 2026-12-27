@@ -54,7 +54,7 @@ This is a **remarkably complete** edge voice AI project. Let me break down the c
 
 ## 🎥 Demo Video
 
-[![DeepToys Demo](assets/demo.png)](https://www.youtube.com/shorts/Gu-uiXXGEOQ)
+[![DeepToys Demo](assets/demo.png)](https://www.youtube.com/shorts/Q28DGhtLKyU?feature=share)
 
 ## 🎯 DaaCoo AI
 
