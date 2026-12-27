@@ -36,7 +36,7 @@
 
 ## 🎥 Demo Video
 
-[![DeepToys Demo](assets/demo.png)](https://www.youtube.com/shorts/Gu-uiXXGEOQ) 
+[![DeepToys Demo](assets/demo.png)](https://www.youtube.com/shorts/Q28DGhtLKyU?feature=share) 
 
 ## 📐 架构三层解读
 
