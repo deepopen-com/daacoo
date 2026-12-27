@@ -1,4 +1,4 @@
-## want  12 US dollars smart voice robot  
+##   smart voice robot !!  12 US dollars !! 
 
 ![](https://github.com/deepopen-com/daacoo/blob/main/assets/chatrobot.jpg)
 
