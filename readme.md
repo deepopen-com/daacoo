@@ -1,7 +1,5 @@
 ##   smart voice robot !!  12 US dollars !! 
 
-![](https://github.com/deepopen-com/daacoo/blob/main/assets/chatrobot.jpg)
-
 email   19910761882@163.com
 
 ESP32‑based AI voice assistant hardware solution;
@@ -25,7 +23,7 @@ English | [中文](README.zh.md)
 
  </div>
   
- <img src="assets/cover.png" alt="Elato Logo" width="100%">
+ <img src="assets/chatrobot.jpg" alt="Elato Logo" width="100%">
 </a>
 
 <br />
