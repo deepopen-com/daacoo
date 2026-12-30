@@ -250,8 +250,9 @@ export function extractPcmFromWav(wavBuffer: Buffer): Buffer | null {
                 return pcmData;
             }
 
-            // Move to next chunk
-            offset += 8 + chunkSize;
+            // Move to next chunk. RIFF chunks are word-aligned: a chunk with an
+            // odd size is followed by one pad byte that is not counted in chunkSize.
+            offset += 8 + chunkSize + (chunkSize % 2);
         }
 
         console.error('No data chunk found in WAV file');
